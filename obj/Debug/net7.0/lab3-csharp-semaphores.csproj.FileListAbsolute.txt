@@ -1,0 +1,14 @@
+C:\Users\koste\OneDrive\Desktop\lab3-csharp-semaphores\bin\Debug\net7.0\lab3-csharp-semaphores.exe
+C:\Users\koste\OneDrive\Desktop\lab3-csharp-semaphores\bin\Debug\net7.0\lab3-csharp-semaphores.deps.json
+C:\Users\koste\OneDrive\Desktop\lab3-csharp-semaphores\bin\Debug\net7.0\lab3-csharp-semaphores.runtimeconfig.json
+C:\Users\koste\OneDrive\Desktop\lab3-csharp-semaphores\bin\Debug\net7.0\lab3-csharp-semaphores.dll
+C:\Users\koste\OneDrive\Desktop\lab3-csharp-semaphores\bin\Debug\net7.0\lab3-csharp-semaphores.pdb
+C:\Users\koste\OneDrive\Desktop\lab3-csharp-semaphores\obj\Debug\net7.0\lab3-csharp-semaphores.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\koste\OneDrive\Desktop\lab3-csharp-semaphores\obj\Debug\net7.0\lab3-csharp-semaphores.AssemblyInfoInputs.cache
+C:\Users\koste\OneDrive\Desktop\lab3-csharp-semaphores\obj\Debug\net7.0\lab3-csharp-semaphores.AssemblyInfo.cs
+C:\Users\koste\OneDrive\Desktop\lab3-csharp-semaphores\obj\Debug\net7.0\lab3-csharp-semaphores.csproj.CoreCompileInputs.cache
+C:\Users\koste\OneDrive\Desktop\lab3-csharp-semaphores\obj\Debug\net7.0\lab3-csharp-semaphores.dll
+C:\Users\koste\OneDrive\Desktop\lab3-csharp-semaphores\obj\Debug\net7.0\refint\lab3-csharp-semaphores.dll
+C:\Users\koste\OneDrive\Desktop\lab3-csharp-semaphores\obj\Debug\net7.0\lab3-csharp-semaphores.pdb
+C:\Users\koste\OneDrive\Desktop\lab3-csharp-semaphores\obj\Debug\net7.0\lab3-csharp-semaphores.genruntimeconfig.cache
+C:\Users\koste\OneDrive\Desktop\lab3-csharp-semaphores\obj\Debug\net7.0\ref\lab3-csharp-semaphores.dll
